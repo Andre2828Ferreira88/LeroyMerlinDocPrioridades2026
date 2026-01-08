@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <title>Status de Prioridade — Leroy Merlin</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  Leroy Merlin | Prioridade de Documentos
+</div>
+
+<div class="container">
+
+  <!-- 🔹 Bloco explicativo -->
+  <div class="intro-box">
+    <h2>Consulta de Prioridade</h2>
+    <p>
+      Utilize este painel para acompanhar, em tempo real, o status de validação
+      dos documentos de prestadores com prioridade solicitada.
+    </p>
+    <ul>
+      <li>🔍 Digite o <b>CNPJ</b> do prestador</li>
+      <li>⏱️ O sistema atualiza automaticamente</li>
+      <li>✅ Veja se o prestador está <b>aprovado</b> ou <b>pendente</b></li>
+    </ul>
+  </div>
+
+  <!-- 🔹 Busca -->
+<div class="search">
+  <textarea
+    id="cnpj"
+    rows="4"
+    placeholder="Digite um CNPJ por linha"
+  ></textarea>
+
+  <div id="loading" class="loading hidden">
+    Consultando planilha em tempo real…
+  </div>
+</div>
+
+
+  <!-- 🔹 Estado vazio -->
+  <div id="estado-inicial" class="empty-state">
+    <p>Nenhum prestador consultado ainda</p>
+    <span>Digite um CNPJ acima para visualizar o status</span>
+  </div>
+
+  <!-- 🔹 Resultado -->
+  <div id="resultado" class="hidden"></div>
+
+</div>
+
+<footer class="footer">
+  Sistema interno • Leroy Merlin
+</footer>
+
+
+<script src="/static/app.js"></script>
+</body>
+
+</html>

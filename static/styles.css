@@ -1,0 +1,280 @@
+:root {
+  --leroy-green: #7AC143;
+  --leroy-green-dark: #5C8F32;
+  --bg: #F5F7F8;
+  --white: #FFFFFF;
+  --text: #1A1A1A;
+  --muted: #6B7280;
+  --border: #E0E0E0;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* 🔹 Barra superior Leroy */
+.topbar {
+  background: var(--leroy-green);
+  color: white;
+  padding: 18px 24px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Layout */
+.container {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 24px;
+}
+
+/* Busca */
+.search {
+  background: var(--white);
+  border-left: 6px solid var(--leroy-green);
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 24px;
+}
+
+.search input {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.loading {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Card resultado */
+.card {
+  background: var(--white);
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+/* Cabeçalho do card */
+.card-header {
+  background: #F9FBF8;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* Status */
+.status-badge {
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.status-ok {
+  background: #E6F4EA;
+  color: #1E7E34;
+  border: 1px solid #B7E0C2;
+}
+
+.status-bad {
+  background: #FDECEA;
+  color: #C62828;
+  border: 1px solid #F5C2C7;
+}
+
+/* Corpo do card */
+.card-body {
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.block {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 12px;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.value {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.hidden {
+  display: none;
+}
+/* 🔹 Bloco introdutório */
+.intro-box {
+  background: #ffffff;
+  border-left: 6px solid var(--leroy-green);
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 24px;
+}
+
+.intro-box h2 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+}
+
+.intro-box p {
+  margin: 0 0 12px 0;
+  color: var(--muted);
+}
+
+.intro-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.intro-box li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* 🔹 Estado vazio */
+.empty-state {
+  background: #ffffff;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  padding: 40px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.empty-state p {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.empty-state span {
+  font-size: 13px;
+}
+
+/* 🔹 Rodapé */
+.footer {
+  margin-top: 40px;
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
+.search textarea {
+  width: 100%;
+  min-height: 110px;
+  resize: vertical;
+  padding: 14px;
+  font-size: 15px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  line-height: 1.4;
+}
+
+
+/* ===============================
+   📱 RESPONSIVO — MOBILE
+   =============================== */
+@media (max-width: 768px) {
+
+  .container {
+    padding: 0 16px;
+  }
+
+  /* Topbar */
+  .topbar {
+    font-size: 16px;
+    padding: 14px 16px;
+  }
+
+  /* Busca */
+  .search {
+    padding: 16px;
+  }
+
+  .search textarea {
+    min-height: 140px;
+    font-size: 16px;
+  }
+
+  /* Cards */
+  .card {
+    margin-bottom: 20px;
+  }
+
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .card-header h2 {
+    font-size: 16px;
+  }
+
+  .status-badge {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  /* Grid vira coluna */
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .block {
+    padding: 14px;
+  }
+
+  .label {
+    font-size: 13px;
+  }
+
+  .value {
+    font-size: 15px;
+  }
+
+  /* Estado vazio */
+  .empty-state {
+    padding: 28px 16px;
+    font-size: 14px;
+  }
+
+  /* Footer */
+  .footer {
+    font-size: 11px;
+    padding: 10px;
+  }
+}
